@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Hey, I'm Tedy.</title>
+  <desc id="description">Frontend and mobile developer based in Indonesia.</desc>
+  <rect width="1200" height="360" fill="#f4f1e8" />
+  <rect width="12" height="360" fill="#174c3c" />
+  <text x="64" y="77" fill="#174c3c" font-family="Arial, Helvetica, sans-serif" font-size="24">Frontend &amp; mobile developer</text>
+  <text x="58" y="203" fill="#1c2923" font-family="Arial, Helvetica, sans-serif" font-size="106" font-weight="700" letter-spacing="-5">Hey, I'm Tedy<tspan fill="#174c3c">.</tspan></text>
+  <path d="M64 250H1136" stroke="#c9cec3" stroke-width="2" />
+  <text x="64" y="305" fill="#46574b" font-family="Arial, Helvetica, sans-serif" font-size="23">Based in Indonesia</text>
+  <text x="1136" y="305" text-anchor="end" fill="#174c3c" font-family="Arial, Helvetica, sans-serif" font-size="23">tedyfazrin.com</text>
+</svg>
