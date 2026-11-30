@@ -1,5 +1,5 @@
 <a href="https://tedyfazrin.com">
-  <img src="./assets/header.svg" width="100%" alt="Hi, I'm Tedy Fazrin. I build interfaces for web, mobile and desktop with TypeScript, React, React Native and Next.js." />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Hi, I'm Tedy Fazrin. I build interfaces for web, mobile and desktop with TypeScript, React, React Native and Next.js." />
 </a>
 
 <p align="center">
