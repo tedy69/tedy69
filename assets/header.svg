@@ -1,11 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-  <title id="title">Hey, I'm Tedy.</title>
-  <desc id="description">Frontend and mobile developer based in Indonesia.</desc>
-  <rect width="1200" height="360" fill="#f4f1e8" />
-  <rect width="12" height="360" fill="#174c3c" />
-  <text x="64" y="77" fill="#174c3c" font-family="Arial, Helvetica, sans-serif" font-size="24">Frontend &amp; mobile developer</text>
-  <text x="58" y="203" fill="#1c2923" font-family="Arial, Helvetica, sans-serif" font-size="106" font-weight="700" letter-spacing="-5">Hey, I'm Tedy<tspan fill="#174c3c">.</tspan></text>
-  <path d="M64 250H1136" stroke="#c9cec3" stroke-width="2" />
-  <text x="64" y="305" fill="#46574b" font-family="Arial, Helvetica, sans-serif" font-size="23">Based in Indonesia</text>
-  <text x="1136" y="305" text-anchor="end" fill="#174c3c" font-family="Arial, Helvetica, sans-serif" font-size="23">tedyfazrin.com</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="218" viewBox="0 0 800 218" role="img" aria-labelledby="title description">
+  <title id="title">Hi, I'm Tedy Fazrin.</title>
+  <desc id="description">I build interfaces for web, mobile and desktop. TypeScript, React, React Native and Next.js.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0v22" fill="none" stroke="#354067" stroke-opacity=".43"/>
+    </pattern>
+    <clipPath id="panel"><rect width="800" height="218" rx="18"/></clipPath>
+  </defs>
+  <rect width="800" height="218" rx="18" fill="#161d34"/>
+  <g clip-path="url(#panel)">
+    <path d="M650 0h150v218H498z" fill="url(#grid)"/>
+    <path d="M648 0 496 218" stroke="#2a3554"/>
+    <path d="M0 0h210" stroke="#8eb2ff" stroke-width="4"/>
+  </g>
+  <rect x=".5" y=".5" width="799" height="217" rx="17.5" fill="none" stroke="#303b5a"/>
+  <g aria-hidden="true">
+    <rect x="37" y="74" width="99" height="92" rx="20" fill="#e98965"/>
+    <rect x="31" y="67" width="99" height="92" rx="20" fill="#f5ecdf" stroke="#161d34" stroke-width="3"/>
+    <path d="M56 96h50v11H87v29H75v-29H56z" fill="#161d34"/>
+    <path d="M96 131h10v6H96z" fill="#c85d43"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="155" y="99" fill="#f5f2fb" font-size="54" font-weight="800" letter-spacing="-2">Hi, I'm Tedy Fazrin.</text>
+    <text x="158" y="132" fill="#d7d9ec" font-size="23">I build interfaces for web, mobile and desktop.</text>
+    <g font-size="15" font-weight="700" text-anchor="middle">
+      <rect x="158" y="151" width="103" height="30" rx="7" fill="#25477b"/>
+      <text x="209.5" y="171" fill="#eef5ff">TypeScript</text>
+      <rect x="270" y="151" width="76" height="30" rx="7" fill="#23564f"/>
+      <text x="308" y="171" fill="#edfdf6">React</text>
+      <rect x="355" y="151" width="119" height="30" rx="7" fill="#493969"/>
+      <text x="414.5" y="171" fill="#f8f2ff">React Native</text>
+      <rect x="483" y="151" width="81" height="30" rx="7" fill="#68432e"/>
+      <text x="523.5" y="171" fill="#fff4e9">Next.js</text>
+    </g>
+    <g transform="translate(626 25)">
+      <rect width="142" height="32" rx="7" fill="#f3a786"/>
+      <text x="71" y="21" text-anchor="middle" fill="#291c28" font-weight="700" font-size="15">tedyfazrin.com</text>
+    </g>
+  </g>
 </svg>
