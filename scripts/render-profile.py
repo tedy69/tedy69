@@ -20,6 +20,7 @@ MUTED = "#b7c2e0"
 FONT = "Arial, Helvetica, sans-serif"
 LEVELS = ("#2a3551", "#1e5147", "#28745c", "#55ab81", "#91d8a3")
 ONE_DAY = timedelta(days=1)
+YEAR_DAYS = 365
 
 
 @dataclass(frozen=True)
@@ -74,19 +75,17 @@ def fetch(url, headers=None):
 def load_calendar():
     parser = CalendarParser()
     parser.feed(fetch(f"https://github.com/users/{OWNER}/contributions"))
-    days = sorted(
-        (Day(day, parser.counts[cell], level) for cell, (day, level) in parser.cells.items()),
-        key=lambda day: day.date,
-    )
+    # GitHub can include extra days to align the start of the graph to Sunday.
+    cells = sorted((day, level, cell) for cell, (day, level) in parser.cells.items())[-YEAR_DAYS:]
     today = datetime.now(timezone.utc).date()
     if not (
-        365 <= len(days) <= 367
-        and 0 <= (today - days[-1].date).days <= 1
-        and all(right.date - left.date == ONE_DAY for left, right in zip(days, days[1:]))
-        and all(0 <= day.level < len(LEVELS) for day in days)
+        len(cells) == YEAR_DAYS
+        and today - ONE_DAY <= cells[-1][0] <= today
+        and all(right[0] - left[0] == ONE_DAY for left, right in zip(cells, cells[1:]))
+        and all(0 <= level < len(LEVELS) and cell in parser.counts for _, level, cell in cells)
     ):
         raise ValueError("GitHub returned an incomplete or stale contribution calendar.")
-    return days
+    return [Day(day, parser.counts[cell], level) for day, level, cell in cells]
 
 
 def load_repos():
