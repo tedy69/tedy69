@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="271" viewBox="0 0 800 271" role="img" aria-labelledby="title desc">
 <title id="title">On GitHub</title>
-<desc id="desc">743 contributions (last year), 0 current streak (days), 9 longest streak (days in the last year), 75 active days (last year), 83 public repos, 13 stars earned, 10 forks received. Through Dec 14, 2026.</desc>
+<desc id="desc">742 contributions (last year), 0 current streak (days), 9 longest streak (days in the last year), 74 active days (last year), 83 public repos, 13 stars earned, 10 forks received. Through Dec 15, 2026.</desc>
 <rect x="0.5" y="0.5" width="799" height="270" rx="17.5" fill="#161d34" stroke="#303b5a"/>
 <text x="22" y="43" fill="#f5f2fb" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">On GitHub</text>
-<text x="778" y="42" fill="#b7c2e0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end">Through Dec 14, 2026</text>
+<text x="778" y="42" fill="#b7c2e0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end">Through Dec 15, 2026</text>
 <rect x="22" y="62" width="180" height="122" rx="12" fill="#233f6a"/>
 <path transform="translate(169 76)" d="M2 4h15v13H2zM5 2v5m9-5v5M2 9h15" fill="none" stroke="#a9c7fd" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="36" y="112" fill="#f5f2fb" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" text-anchor="start">743</text>
+<text x="36" y="112" fill="#f5f2fb" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" text-anchor="start">742</text>
 <text x="37" y="143" fill="#f5f2fb" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Contributions</text>
 <text x="37" y="165" fill="#a9c7fd" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Last year</text>
 <rect x="214" y="62" width="180" height="122" rx="12" fill="#214e48"/>
@@ -21,7 +21,7 @@
 <text x="421" y="165" fill="#ffd39e" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Days in the last year</text>
 <rect x="598" y="62" width="180" height="122" rx="12" fill="#473869"/>
 <path transform="translate(745 76)" d="M3 15V11m6 4V7m6 8V3M1 17h17" fill="none" stroke="#d9c6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="612" y="112" fill="#f5f2fb" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" text-anchor="start">75</text>
+<text x="612" y="112" fill="#f5f2fb" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" text-anchor="start">74</text>
 <text x="613" y="143" fill="#f5f2fb" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Active days</text>
 <text x="613" y="165" fill="#d9c6ff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Last year</text>
 <rect x="22" y="197" width="244" height="52" rx="10" fill="#25485d"/>
